@@ -1,0 +1,675 @@
+{
+  "tool": "pm-wrapped",
+  "version": "0.1.0",
+  "year": 2026,
+  "years": [
+    2026
+  ],
+  "zone": "Europe/London",
+  "me": {
+    "name": "Riley Park",
+    "inferred": false,
+    "matched": [
+      "Riley Park",
+      "riley@fernhill.example"
+    ]
+  },
+  "redacted": false,
+  "headline": "You wrote 315 tickets and spent 38% of 2026 in meetings",
+  "summary": "Riley Park's 2026 in product, in eight cards. Archetype: The Closer. Word of the year: export.",
+  "sources": [
+    {
+      "kind": "ics",
+      "name": "examples/sample-year/calendar.ics",
+      "count": 780
+    },
+    {
+      "kind": "jira",
+      "name": "examples/sample-year/jira.csv",
+      "count": 375
+    },
+    {
+      "kind": "linear",
+      "name": "examples/sample-year/linear.csv",
+      "count": 99
+    },
+    {
+      "kind": "slack",
+      "name": "examples/sample-year/slack-product.json",
+      "count": 2819
+    },
+    {
+      "kind": "slack-users",
+      "name": "examples/sample-year/slack-users.json",
+      "count": 25
+    }
+  ],
+  "totals": {
+    "tickets": 315,
+    "ticketsAll": 474,
+    "ticketScope": "mine",
+    "meetings": 1313,
+    "meetingHours": 725.5,
+    "focusHours": 706.8,
+    "focusBlocks": 47,
+    "declined": 0,
+    "workdays": 238,
+    "offDays": 29,
+    "messages": 1790,
+    "collaborators": 30
+  },
+  "settings": {
+    "dayStart": 540,
+    "dayEnd": 1020,
+    "minFocus": 90
+  },
+  "metrics": {
+    "meetingPct": 0.375,
+    "ticketsPerWeek": 6.62,
+    "focusShare": 0.371,
+    "completionRate": 0.87,
+    "medianCycleDays": 11.2,
+    "bugShare": 0.263,
+    "collaborators": 30,
+    "oldOpenShare": 0.044,
+    "messagesPerDay": 7.52
+  },
+  "archetype": {
+    "id": "closer",
+    "name": "The Closer",
+    "line": "Tickets you opened got finished, and quickly.",
+    "ranked": [
+      {
+        "id": "closer",
+        "name": "The Closer",
+        "score": 1.024,
+        "evidence": "87% of your tickets done, median 11.2 days",
+        "rule": "Completion rate of your tickets, against 85%, slowed by a median cycle over 14 days"
+      },
+      {
+        "id": "diplomat",
+        "name": "The Diplomat",
+        "score": 0.833,
+        "evidence": "38% of working hours in meetings",
+        "rule": "Share of working hours in meetings, against 45%"
+      },
+      {
+        "id": "scribe",
+        "name": "The Scribe",
+        "score": 0.828,
+        "evidence": "6.6 tickets written a week",
+        "rule": "Tickets written per working week, against 8"
+      },
+      {
+        "id": "connector",
+        "name": "The Connector",
+        "score": 0.75,
+        "evidence": "30 regular collaborators",
+        "rule": "Regular collaborators, against 40"
+      },
+      {
+        "id": "deep-worker",
+        "name": "The Deep Worker",
+        "score": 0.742,
+        "evidence": "37% of working hours in long focus blocks",
+        "rule": "Share of working hours in focus blocks of 90+ minutes, against 50%"
+      },
+      {
+        "id": "firefighter",
+        "name": "The Firefighter",
+        "score": 0.658,
+        "evidence": "26% of your tickets were bugs",
+        "rule": "Share of your tickets that are bugs, against 40%"
+      },
+      {
+        "id": "broadcaster",
+        "name": "The Broadcaster",
+        "score": 0.301,
+        "evidence": "7.5 messages a working day",
+        "rule": "Slack messages per working day, against 25"
+      },
+      {
+        "id": "gardener",
+        "name": "The Gardener",
+        "score": 0.176,
+        "evidence": "4% of your tickets ran past 90 days",
+        "rule": "Share of your tickets open longer than 90 days, against 25%"
+      }
+    ]
+  },
+  "collaborators": [
+    {
+      "name": "Tomas Reyes",
+      "role": "Engineer",
+      "score": 587,
+      "meetings": 522,
+      "tickets": 33,
+      "messages": 32
+    },
+    {
+      "name": "Aiko Tanaka",
+      "role": "Designer",
+      "score": 509,
+      "meetings": 450,
+      "tickets": 14,
+      "messages": 45
+    },
+    {
+      "name": "Priya Nair",
+      "role": "Engineer",
+      "score": 475,
+      "meetings": 400,
+      "tickets": 33,
+      "messages": 42
+    },
+    {
+      "name": "Lena Fischer",
+      "role": "Engineer",
+      "score": 458.5,
+      "meetings": 379,
+      "tickets": 38,
+      "messages": 42
+    },
+    {
+      "name": "Jonah Weiss",
+      "role": "Engineering manager",
+      "score": 427.5,
+      "meetings": 396,
+      "tickets": 0,
+      "messages": 32
+    },
+    {
+      "name": "Sam Okafor",
+      "role": "Engineer",
+      "score": 401,
+      "meetings": 338,
+      "tickets": 28,
+      "messages": 35
+    },
+    {
+      "name": "Elena Rossi",
+      "role": "Director of product",
+      "score": 234.5,
+      "meetings": 187,
+      "tickets": 1,
+      "messages": 47
+    },
+    {
+      "name": "Marta Silva",
+      "role": "Customer success",
+      "score": 233,
+      "meetings": 188,
+      "tickets": 1,
+      "messages": 44
+    },
+    {
+      "name": "Chloe Martin",
+      "role": "Designer",
+      "score": 192,
+      "meetings": 137,
+      "tickets": 14,
+      "messages": 41
+    },
+    {
+      "name": "Zoe Adams",
+      "role": "Engineer",
+      "score": 188,
+      "meetings": 96,
+      "tickets": 42,
+      "messages": 50
+    },
+    {
+      "name": "Dev Patel",
+      "role": "Engineer",
+      "score": 186.5,
+      "meetings": 99,
+      "tickets": 43,
+      "messages": 45
+    },
+    {
+      "name": "Ruth Mbeki",
+      "role": "Researcher",
+      "score": 182.5,
+      "meetings": 136,
+      "tickets": 6,
+      "messages": 41
+    }
+  ],
+  "cards": [
+    {
+      "id": "tickets",
+      "short": "Tickets",
+      "n": 1,
+      "label": "Tickets written",
+      "kind": "number",
+      "unit": "tickets",
+      "hero": "315",
+      "empty": false,
+      "caption": "About 7 a working week. March was the busiest month, with 45.",
+      "data": {
+        "months": [
+          25,
+          26,
+          45,
+          32,
+          26,
+          27,
+          28,
+          5,
+          38,
+          28,
+          26,
+          9
+        ],
+        "busiestMonth": 2,
+        "bugs": 83,
+        "done": 274,
+        "scope": "mine"
+      }
+    },
+    {
+      "id": "word",
+      "short": "Word",
+      "n": 2,
+      "label": "Your most-used word",
+      "kind": "word",
+      "unit": "",
+      "hero": "export",
+      "empty": false,
+      "caption": "You wrote it 1,064 times in tickets and messages. Runner-up: invoice.",
+      "data": {
+        "words": [
+          {
+            "word": "export",
+            "count": 1064
+          },
+          {
+            "word": "invoice",
+            "count": 382
+          },
+          {
+            "word": "notes",
+            "count": 285
+          },
+          {
+            "word": "carrier",
+            "count": 263
+          },
+          {
+            "word": "pdf",
+            "count": 193
+          }
+        ]
+      }
+    },
+    {
+      "id": "day",
+      "short": "Busiest day",
+      "n": 3,
+      "label": "Busiest meeting day",
+      "kind": "word",
+      "unit": "",
+      "hero": "Tuesday",
+      "empty": false,
+      "caption": "Tuesdays averaged 4.7 hours of meetings. Fridays averaged 1.7.",
+      "data": {
+        "hoursByDay": [
+          141.5,
+          224,
+          150,
+          129.3,
+          80.8,
+          0,
+          0
+        ],
+        "avgByDay": [
+          3.08,
+          4.67,
+          3.06,
+          2.69,
+          1.72,
+          0,
+          0
+        ],
+        "busiest": 1
+      }
+    },
+    {
+      "id": "meetings",
+      "short": "Meetings",
+      "n": 4,
+      "label": "Time in meetings",
+      "kind": "number",
+      "unit": "of working hours",
+      "hero": "38%",
+      "empty": false,
+      "caption": "726 hours across 1,313 meetings. That is 18 working weeks.",
+      "data": {
+        "pct": 0.375,
+        "hours": 725.5,
+        "count": 1313,
+        "monthly": [
+          0.369,
+          0.364,
+          0.381,
+          0.398,
+          0.366,
+          0.396,
+          0.368,
+          0.369,
+          0.413,
+          0.322,
+          0.369,
+          0.377
+        ]
+      }
+    },
+    {
+      "id": "focus",
+      "short": "Focus",
+      "n": 5,
+      "label": "Focus hours",
+      "kind": "number",
+      "unit": "hours",
+      "hero": "707",
+      "empty": false,
+      "caption": "Stretches of 90+ minutes with no meetings. Your longest: 6.8 hours on Friday 2 Oct.",
+      "data": {
+        "weeks": [
+          6.3,
+          17.8,
+          17.5,
+          13,
+          13.8,
+          18,
+          15.5,
+          16.8,
+          14.3,
+          14,
+          15,
+          17.5,
+          15.3,
+          9.8,
+          17,
+          14,
+          9.3,
+          13.3,
+          10.5,
+          19.3,
+          12.3,
+          15.8,
+          16.8,
+          16.8,
+          15,
+          15,
+          13,
+          13.5,
+          11.5,
+          12.8,
+          15,
+          8,
+          0,
+          7.8,
+          13.5,
+          14.3,
+          13,
+          13.5,
+          5.5,
+          17.8,
+          15.8,
+          11,
+          18.8,
+          14,
+          17.5,
+          14.3,
+          12.8,
+          13.8,
+          12.8,
+          18.5,
+          19.8,
+          0,
+          0
+        ],
+        "longestMin": 405,
+        "longestDay": "2 Oct",
+        "share": 0.3711922268907563,
+        "minFocus": 90
+      }
+    },
+    {
+      "id": "longest",
+      "short": "Longest ticket",
+      "n": 6,
+      "label": "Longest-running ticket",
+      "kind": "number",
+      "unit": "days",
+      "hero": "233",
+      "empty": false,
+      "caption": "FERN-115, \"Bulk export for invoice history\", was open from 14 Jan to 4 Sep.",
+      "data": {
+        "key": "FERN-115",
+        "title": "Bulk export for invoice history",
+        "open": false,
+        "startDay": 13,
+        "endDay": 246,
+        "before": false,
+        "runnersUp": [
+          {
+            "key": "FERN-340",
+            "title": "Unblock invoice disputes",
+            "days": 150,
+            "open": false
+          },
+          {
+            "key": "FERN-326",
+            "title": "Improve reconciliation rules",
+            "days": 149,
+            "open": false
+          },
+          {
+            "key": "FERN-275",
+            "title": "Scope CSV export",
+            "days": 144,
+            "open": false
+          }
+        ],
+        "medianCycleDays": 11.2
+      }
+    },
+    {
+      "id": "people",
+      "short": "Collaborators",
+      "n": 7,
+      "label": "Regular collaborators",
+      "kind": "number",
+      "unit": "people",
+      "hero": "30",
+      "empty": false,
+      "caption": "Most of all: Tomas (engineer) and Aiko (designer).",
+      "data": {
+        "top": [
+          {
+            "name": "Tomas Reyes",
+            "role": "Engineer",
+            "score": 587,
+            "meetings": 522,
+            "tickets": 33,
+            "messages": 32,
+            "label": "Tomas Reyes"
+          },
+          {
+            "name": "Aiko Tanaka",
+            "role": "Designer",
+            "score": 509,
+            "meetings": 450,
+            "tickets": 14,
+            "messages": 45,
+            "label": "Aiko Tanaka"
+          },
+          {
+            "name": "Priya Nair",
+            "role": "Engineer",
+            "score": 475,
+            "meetings": 400,
+            "tickets": 33,
+            "messages": 42,
+            "label": "Priya Nair"
+          },
+          {
+            "name": "Lena Fischer",
+            "role": "Engineer",
+            "score": 458.5,
+            "meetings": 379,
+            "tickets": 38,
+            "messages": 42,
+            "label": "Lena Fischer"
+          },
+          {
+            "name": "Jonah Weiss",
+            "role": "Engineering manager",
+            "score": 427.5,
+            "meetings": 396,
+            "tickets": 0,
+            "messages": 32,
+            "label": "Jonah Weiss"
+          }
+        ],
+        "roles": [
+          {
+            "role": "Engineer",
+            "count": 8
+          },
+          {
+            "role": "Teammate",
+            "count": 6
+          },
+          {
+            "role": "Designer",
+            "count": 3
+          },
+          {
+            "role": "Product manager",
+            "count": 2
+          },
+          {
+            "role": "Customer success",
+            "count": 1
+          },
+          {
+            "role": "Data analyst",
+            "count": 1
+          },
+          {
+            "role": "Director of product",
+            "count": 1
+          },
+          {
+            "role": "Engineering manager",
+            "count": 1
+          },
+          {
+            "role": "Finance",
+            "count": 1
+          },
+          {
+            "role": "Legal",
+            "count": 1
+          },
+          {
+            "role": "Marketing",
+            "count": 1
+          },
+          {
+            "role": "Researcher",
+            "count": 1
+          },
+          {
+            "role": "Sales",
+            "count": 1
+          },
+          {
+            "role": "Security",
+            "count": 1
+          },
+          {
+            "role": "Support",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "archetype",
+      "short": "Archetype",
+      "n": 8,
+      "label": "Your PM archetype",
+      "kind": "word",
+      "unit": "",
+      "hero": "The Closer",
+      "empty": false,
+      "caption": "Tickets you opened got finished, and quickly.",
+      "data": {
+        "id": "closer",
+        "ranked": [
+          {
+            "id": "closer",
+            "name": "The Closer",
+            "score": 1.024,
+            "evidence": "87% of your tickets done, median 11.2 days",
+            "rule": "Completion rate of your tickets, against 85%, slowed by a median cycle over 14 days"
+          },
+          {
+            "id": "diplomat",
+            "name": "The Diplomat",
+            "score": 0.833,
+            "evidence": "38% of working hours in meetings",
+            "rule": "Share of working hours in meetings, against 45%"
+          },
+          {
+            "id": "scribe",
+            "name": "The Scribe",
+            "score": 0.828,
+            "evidence": "6.6 tickets written a week",
+            "rule": "Tickets written per working week, against 8"
+          },
+          {
+            "id": "connector",
+            "name": "The Connector",
+            "score": 0.75,
+            "evidence": "30 regular collaborators",
+            "rule": "Regular collaborators, against 40"
+          },
+          {
+            "id": "deep-worker",
+            "name": "The Deep Worker",
+            "score": 0.742,
+            "evidence": "37% of working hours in long focus blocks",
+            "rule": "Share of working hours in focus blocks of 90+ minutes, against 50%"
+          },
+          {
+            "id": "firefighter",
+            "name": "The Firefighter",
+            "score": 0.658,
+            "evidence": "26% of your tickets were bugs",
+            "rule": "Share of your tickets that are bugs, against 40%"
+          },
+          {
+            "id": "broadcaster",
+            "name": "The Broadcaster",
+            "score": 0.301,
+            "evidence": "7.5 messages a working day",
+            "rule": "Slack messages per working day, against 25"
+          },
+          {
+            "id": "gardener",
+            "name": "The Gardener",
+            "score": 0.176,
+            "evidence": "4% of your tickets ran past 90 days",
+            "rule": "Share of your tickets open longer than 90 days, against 25%"
+          }
+        ]
+      }
+    }
+  ],
+  "warnings": []
+}

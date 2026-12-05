@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Your year in product as eight story cards. Open Jira or Linear CSV exports, a calendar .ics and Slack JSON; everything is read in your browser and never uploaded.">
+<title>PM Wrapped: your year in product</title>
+<link rel="preload" href="../src/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%235B2EFF'/%3E%3Crect x='7' y='6' width='14' height='18' fill='%23D6FF5C'/%3E%3Crect x='11' y='9' width='14' height='18' fill='%23FF9FE0'/%3E%3C/svg%3E">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="./">pm-wrapped</a>
+    <p class="privacy">Runs in your browser. Nothing is uploaded.</p>
+    <button class="ghost theme" id="theme" type="button" aria-pressed="false">Dark</button>
+  </div>
+</header>
+
+<main class="wrap app">
+  <div class="head">
+    <p class="meta" id="meta">Loading the example year</p>
+    <h1 id="headline">Your year in product</h1>
+    <p class="lede" id="lede"></p>
+  </div>
+  <section class="stage" aria-roledescription="carousel" aria-label="Your eight cards">
+    <div class="viewport" id="viewport" tabindex="0" aria-describedby="hint">
+      <img id="card" alt="" width="1080" height="1350" draggable="false">
+    </div>
+    <div class="nav">
+      <button class="btn round" id="prev" type="button" aria-label="Previous card"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <p class="count" id="count" aria-live="polite">Card 1 of 8</p>
+      <button class="btn round" id="next" type="button" aria-label="Next card"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <p class="hint" id="hint">Swipe or tap the edges on a phone. Arrow keys, Home and End on a keyboard.</p>
+  </section>
+
+  <section class="side">
+    <ol class="thumbs" id="thumbs" aria-label="Jump to a card"></ol>
+
+    <div class="export">
+      <fieldset class="seg">
+        <legend>Card size</legend>
+        <label><input type="radio" name="size" value="story" checked><span>Story 1080 x 1350</span></label>
+        <label><input type="radio" name="size" value="wide"><span>Wide 1200 x 630</span></label>
+      </fieldset>
+      <div class="buttons">
+        <button class="btn primary" id="png" type="button">Download PNG</button>
+        <button class="btn" id="svg" type="button">Download SVG</button>
+        <button class="btn" id="report" type="button">Summary page</button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+
+    <section class="data" aria-labelledby="dataTitle">
+      <h2 id="dataTitle">Your data</h2>
+      <p class="intro">Jira or Linear CSV exports, a calendar export (.ics) and Slack channel JSON. Add any mix; each file is detected from its content.</p>
+      <input class="sr" type="file" id="files" multiple accept=".csv,.ics,.json,text/csv,text/calendar,application/json">
+      <label class="drop" id="drop" for="files">
+        <span class="drop-main">Drop exports here, or choose files</span>
+        <span class="drop-sub">.csv .ics .json, up to 20 MB each</span>
+      </label>
+      <p class="error" id="error" role="alert" hidden></p>
+      <ul class="sources" id="sources" aria-label="Loaded files"></ul>
+      <div class="fields">
+        <label class="field"><span>You are</span><input id="me" type="text" autocomplete="off" spellcheck="false" placeholder="Name or email as in your exports"></label>
+        <label class="field"><span>Year</span><select id="year"></select></label>
+      </div>
+      <label class="check"><input type="checkbox" id="redact"><span>Hide names on the cards</span></label>
+      <button class="btn ghost" id="reset" type="button" hidden>Back to the example year</button>
+    </section>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p class="lockup"><b>pm-wrapped</b><span>Part of the PM tools family</span><span>github.com/yashkkapilesh/pm-wrapped</span></p>
+  <p class="priv">Files are read with the File API and stay in this tab. No network requests, no storage, no tracking.</p>
+</footer>
+</body>
+</html>

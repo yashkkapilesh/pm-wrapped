@@ -1,0 +1,33 @@
+{
+  "me": [
+    "Riley Park",
+    "riley@fernhill.example"
+  ],
+  "tz": "Europe/London",
+  "people": {
+    "Tomas Reyes": "Engineer",
+    "Priya Nair": "Engineer",
+    "Sam Okafor": "Engineer",
+    "Lena Fischer": "Engineer",
+    "Zoe Adams": "Engineer",
+    "Dev Patel": "Engineer",
+    "Aiko Tanaka": "Designer",
+    "Chloe Martin": "Designer",
+    "Jonah Weiss": "Engineering manager",
+    "Ruth Mbeki": "Researcher",
+    "Ben Carter": "Data analyst",
+    "Elena Rossi": "Director of product",
+    "Omar Haddad": "Sales",
+    "Nina Kowalski": "Support",
+    "Felix Grant": "Marketing",
+    "Marta Silva": "Customer success",
+    "Leo Brandt": "Product manager",
+    "Maya Chen": "Product manager",
+    "Hugo Laurent": "Finance",
+    "Ines Duarte": "Legal",
+    "Kai Nakamura": "Security",
+    "Grace Obi": "Engineer",
+    "Arun Mehta": "Engineer",
+    "Sofia Lind": "Designer"
+  }
+}

@@ -1,0 +1,32 @@
+name: Bug report
+description: A card shows a wrong number, an export is not recognised, something crashes or renders badly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and the output. Please do not attach real exports. A few invented CSV rows or one VEVENT with .example emails that reproduce the issue are ideal; `--redact` helps when sharing output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: source
+    attributes:
+      label: Input
+      options: [Jira CSV, Linear CSV, Calendar .ics, Slack export JSON, Several]
+  - type: input
+    id: version
+    attributes:
+      label: pm-wrapped version and Node version
+      placeholder: pm-wrapped 0.1.0, Node 22.x
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where?
+      options: [CLI, Web app, Agent skill, Library API]

@@ -1,0 +1,25 @@
+name: New archetype, importer or card
+description: Propose a PM archetype rule, a new export format to import, or a new card.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Archetype rule, Importer (new export format), Card, Stopword or word rule]
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: Rule or format
+      description: The deterministic condition (a metric and a benchmark), or the export's column names. It must work without an LLM.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example
+      description: An invented sample (no real names or company data) so we can add a test.
+    validations:
+      required: true

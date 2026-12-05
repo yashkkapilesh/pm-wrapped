@@ -1,0 +1,46 @@
+{
+  "name": "pm-wrapped",
+  "version": "0.1.0",
+  "description": "Your year in product as eight story cards. Reads Jira and Linear CSV exports, a calendar .ics and Slack JSON: tickets written, word of the year, busiest meeting day, meeting share, focus hours, longest-running ticket, collaborators and a PM archetype. Local, deterministic, no API key.",
+  "type": "module",
+  "bin": {
+    "pm-wrapped": "bin/pm-wrapped.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./render": "./src/render/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "web/",
+    "skill/",
+    "examples/sample-year/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js",
+    "demo": "node bin/pm-wrapped.js demo",
+    "examples": "node scripts/build-examples.js",
+    "sample": "node scripts/make-sample.js",
+    "web": "node bin/pm-wrapped.js web"
+  },
+  "keywords": ["year-in-review", "product-management", "jira", "linear", "ics", "slack", "story-cards", "wrapped", "cli", "deterministic", "local-first"],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashkkapilesh/pm-wrapped.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yashkkapilesh/pm-wrapped/issues"
+  },
+  "homepage": "https://github.com/yashkkapilesh/pm-wrapped#readme"
+}

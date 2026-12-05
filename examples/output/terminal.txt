@@ -1,0 +1,29 @@
+pm-wrapped 0.1.0  2026  Riley Park  times in Europe/London
+
+You wrote 315 tickets and spent 38% of 2026 in meetings
+Riley Park's 2026 in product, in eight cards. Archetype: The Closer. Word of
+the year: export.
+
+1  Tickets written         315                tickets
+   About 7 a working week. March was the busiest month, with 45.
+2  Your most-used word     export
+   You wrote it 1,064 times in tickets and messages. Runner-up: invoice.
+3  Busiest meeting day     Tuesday
+   Tuesdays averaged 4.7 hours of meetings. Fridays averaged 1.7.
+4  Time in meetings        38%                of working hours
+   726 hours across 1,313 meetings. That is 18 working weeks.
+5  Focus hours             707                hours
+   Stretches of 90+ minutes with no meetings. Your longest: 6.8 hours on
+   Friday 2 Oct.
+6  Longest-running ticket  233                days
+   FERN-115, "Bulk export for invoice history", was open from 14 Jan to 4
+   Sep.
+7  Regular collaborators   30                 people
+   Most of all: Tomas (engineer) and Aiko (designer).
+8  Your PM archetype       The Closer
+   Tickets you opened got finished, and quickly.
+
+Sources: examples/sample-year/calendar.ics (780),
+examples/sample-year/jira.csv (375), examples/sample-year/linear.csv (99),
+examples/sample-year/slack-product.json (2819),
+examples/sample-year/slack-users.json (25)

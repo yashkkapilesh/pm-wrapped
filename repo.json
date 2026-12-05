@@ -1,0 +1,6 @@
+{
+  "name": "pm-wrapped",
+  "description": "Your year in product as eight bold story cards. Drop in Jira or Linear CSV, a calendar .ics and Slack JSON: tickets written, word of the year, busiest meeting day, meeting share, focus hours, longest-running ticket, collaborators and a PM archetype. Runs in your browser or CLI; nothing is uploaded.",
+  "topics": ["product-management", "year-in-review", "jira", "linear", "calendar", "ics", "slack", "story-cards", "local-first", "cli", "web-app", "pm-tools"],
+  "homepage": ""
+}
