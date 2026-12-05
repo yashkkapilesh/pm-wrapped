@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained HTML summary: the finding on a violet band, the deck of eight cards as the
 // picture, then the tables behind every card. No scripts, no external resources, strict CSP,
 // embedded fonts. All user-derived text is escaped.
@@ -79,7 +80,7 @@ function bar(v, max) {
  * @param {Wrapped} w
  * @param {{note?: string}} [o]
  */
-export function renderHtml(w, o = {}) {
+function raw_renderHtml(w, o = {}) {
   const c = Object.fromEntries(w.cards.map((x) => [x.id, x]));
   const figs = [
     ['Tickets written', c.tickets.empty ? 'none' : c.tickets.hero],
@@ -168,3 +169,5 @@ export function renderHtml(w, o = {}) {
 function clock(m) {
   return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
 }
+
+export function renderHtml(...args) { return enhanceHtml(raw_renderHtml(...args)); }
