@@ -1,0 +1,18 @@
+{
+  "id": "pm-wrapped",
+  "title": "PM Wrapped",
+  "category": "planning-launch-operations",
+  "summary": "Your year in product, with the receipts.",
+  "useCase": "Combine Jira or Linear tickets, calendar exports and Slack channel files into a local review of tickets, meetings, focus time, collaborators and product-management patterns.",
+  "output": "Eight story cards, wide share cards, a summary page, JSON and redacted exports.",
+  "platform": "Browser app + Node CLI",
+  "type": "tool",
+  "rank": -49,
+  "helpers": [],
+  "image": "assets/tools/pm-wrapped-900.webp",
+  "imageAlt": "Conceptual editorial cover for PM Wrapped.",
+  "repository": "https://github.com/yashkkapilesh/pm-wrapped",
+  "download": "downloads/tools/pm-wrapped-source.zip",
+  "page": "resources/pm-wrapped.html",
+  "launch": "tools/github/pm-wrapped/web/"
+}
